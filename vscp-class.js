@@ -39,7 +39,7 @@
             !!!!!!!!!!!!!!!!!!!!  W A R N I N G  !!!!!!!!!!!!!!!!!!!!
                            This file is auto-generated
                 see https://github.com/grodansparadis/vscp-classes
-                        Generated: 2025-02-20 18:01:06.073280
+                        Generated: 2026-11-30 11:19:07.709964
 */
 
 
@@ -155,6 +155,7 @@ module.exports.VSCP_CLASS2_DISPLAY = 1030;
 module.exports.VSCP_CLASS2_SECURITY = 1034;
 module.exports.VSCP_CLASS2_MEASUREMENT_STR = 1040;
 module.exports.VSCP_CLASS2_MEASUREMENT_FLOAT = 1060;
+module.exports.VSCP_CLASS2_TIMED_WEATHER_FORECAST = 1080;
 module.exports.VSCP_CLASS2_VSCPD = 65535;
 
 // Assign elements to class map
@@ -259,4 +260,5 @@ vscp_class_map.set(1030,'CLASS2.DISPLAY');
 vscp_class_map.set(1034,'CLASS2.SECURITY');
 vscp_class_map.set(1040,'CLASS2.MEASUREMENT_STR');
 vscp_class_map.set(1060,'CLASS2.MEASUREMENT_FLOAT');
+vscp_class_map.set(1080,'CLASS2.TIMED_WEATHER_FORECAST');
 vscp_class_map.set(65535,'CLASS2.VSCPD');
