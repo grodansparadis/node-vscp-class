@@ -39,7 +39,7 @@
             !!!!!!!!!!!!!!!!!!!!  W A R N I N G  !!!!!!!!!!!!!!!!!!!!
                            This file is auto-generated
                 see https://github.com/grodansparadis/vscp-classes
-                        Generated: 2026-12-16 14:25:01.683018
+                        Generated: 2026-12-18 16:59:14.545065
 */
 
 
@@ -91,6 +91,7 @@ module.exports.VSCP_CLASS1_WEATHER = 90;
 module.exports.VSCP_CLASS1_WEATHER_FORECAST = 95;
 module.exports.VSCP_CLASS1_PHONE = 100;
 module.exports.VSCP_CLASS1_DISPLAY = 102;
+module.exports.VSCP_CLASS1_ENERGY_STATUS = 108;
 module.exports.VSCP_CLASS1_IR = 110;
 module.exports.VSCP_CLASS1_CONFIGURATION = 120;
 module.exports.VSCP_CLASS1_GNSS = 206;
@@ -137,6 +138,7 @@ module.exports.VSCP_CLASS2_LEVEL1_WEATHER = 602;
 module.exports.VSCP_CLASS2_LEVEL1_WEATHERFORECAST = 607;
 module.exports.VSCP_CLASS2_LEVEL1_PHONE = 612;
 module.exports.VSCP_CLASS2_LEVEL1_DISPLAY = 614;
+module.exports.VSCP_CLASS2_LEVEL1_ENERGY_STATUS = 620;
 module.exports.VSCP_CLASS2_LEVEL1_IR = 622;
 module.exports.VSCP_CLASS2_LEVEL1_GNSS = 718;
 module.exports.VSCP_CLASS2_LEVEL1_WIRELESS = 724;
@@ -196,6 +198,7 @@ vscp_class_map.set(90,'CLASS1.WEATHER');
 vscp_class_map.set(95,'CLASS1.WEATHER_FORECAST');
 vscp_class_map.set(100,'CLASS1.PHONE');
 vscp_class_map.set(102,'CLASS1.DISPLAY');
+vscp_class_map.set(108,'CLASS1.ENERGY_STATUS');
 vscp_class_map.set(110,'CLASS1.IR');
 vscp_class_map.set(120,'CLASS1.CONFIGURATION');
 vscp_class_map.set(206,'CLASS1.GNSS');
@@ -242,6 +245,7 @@ vscp_class_map.set(602,'CLASS2.LEVEL1.WEATHER');
 vscp_class_map.set(607,'CLASS2.LEVEL1.WEATHERFORECAST');
 vscp_class_map.set(612,'CLASS2.LEVEL1.PHONE');
 vscp_class_map.set(614,'CLASS2.LEVEL1.DISPLAY');
+vscp_class_map.set(620,'CLASS2.LEVEL1.ENERGY_STATUS');
 vscp_class_map.set(622,'CLASS2.LEVEL1.IR');
 vscp_class_map.set(718,'CLASS2.LEVEL1.GNSS');
 vscp_class_map.set(724,'CLASS2.LEVEL1.WIRELESS');
